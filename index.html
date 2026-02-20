@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>17歳の垢抜けパーソナルダイエット診断</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: #FAF7F2;
+            color: #5D544F;
+        }
+        .serif { font-family: 'Playfair Display', serif; }
+        .bg-korean { background-color: #F3EBE1; }
+        .accent-color { color: #D4A373; }
+        .btn-gradient {
+            background: linear-gradient(135deg, #E9D5CA 0%, #D4A373 100%);
+        }
+        .fade-in { animation: fadeIn 0.8s ease-in-out; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center text-center px-6">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1516062423079-7ca13cdc7f5a?auto=format&fit=crop&q=80&w=2000" alt="Hero Background" class="w-full h-full object-cover opacity-40">
+        </div>
+        <div class="relative z-10 max-w-2xl fade-in">
+            <span class="serif text-xl md:text-2xl italic tracking-widest block mb-4">Akanuke Project</span>
+            <h1 class="text-3xl md:text-5xl font-light leading-tight mb-6">
+                無理しない、妥協しない。<br>
+                <span class="font-bold">17歳の私にちょうどいい</span><br>
+                垢抜けの正解。
+            </h1>
+            <p class="text-sm md:text-base mb-10 opacity-80 leading-loose">
+                頑張ってるのに変われないのは、やり方が自分に合っていないだけ。<br>
+                30秒の診断で、あなただけの「痩せ方」を見つけよう。
+            </p>
+            <a href="#quiz" class="btn-gradient text-white px-10 py-4 rounded-full text-lg shadow-lg hover:shadow-xl transition duration-300">
+                無料で診断をはじめる
+            </a>
+        </div>
+    </header>
+
+    <!-- Problem Section -->
+    <section class="py-20 bg-white px-6">
+        <div class="max-w-xl mx-auto text-center">
+            <h2 class="text-2xl font-bold mb-10">こんな悩み、ない？</h2>
+            <ul class="space-y-4 text-left">
+                <li class="bg-gray-50 p-4 rounded-lg flex items-center">
+                    <span class="text-red-300 mr-3">×</span> 放課後の寄り道がやめられない
+                </li>
+                <li class="bg-gray-50 p-4 rounded-lg flex items-center">
+                    <span class="text-red-300 mr-3">×</span> コンビニのご飯がメインになっちゃう
+                </li>
+                <li class="bg-gray-50 p-4 rounded-lg flex items-center">
+                    <span class="text-red-300 mr-3">×</span> 激しい運動は、正直続かない…
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="py-20 px-6 bg-korean">
+        <div class="max-w-xl mx-auto bg-white rounded-3xl p-8 shadow-sm">
+            <div id="quiz-container">
+                <div class="text-center mb-8">
+                    <span class="text-sm font-bold text-gray-400">STEP <span id="current-step">1</span> / 3</span>
+                    <h3 id="question-text" class="text-xl font-bold mt-2">放課後、ついつい食べちゃうのは？</h3>
+                </div>
+                <div id="options" class="space-y-4">
+                    <button onclick="nextQuestion('A')" class="w-full py-4 px-6 border border-gray-200 rounded-xl hover:bg-gray-50 hover:border-accent transition text-left">A. コンビニのホットスナック</button>
+                    <button onclick="nextQuestion('B')" class="w-full py-4 px-6 border border-gray-200 rounded-xl hover:bg-gray-50 hover:border-accent transition text-left">B. インスタで見た話題のスイーツ</button>
+                    <button onclick="nextQuestion('C')" class="w-full py-4 px-6 border border-gray-200 rounded-xl hover:bg-gray-50 hover:border-accent transition text-left">C. 特に何も食べないけど塾前に夜食</button>
+                </div>
+            </div>
+
+            <!-- Result Section (Hidden initially) -->
+            <div id="result-container" class="hidden text-center">
+                <span class="text-accent-color font-bold block mb-2">診断結果</span>
+                <h3 id="result-type" class="text-2xl font-bold mb-4">「コンビニ活用・賢い垢抜けタイプ」</h3>
+                <p id="result-desc" class="text-sm leading-relaxed mb-8">
+                    あなたは忙しい毎日の中で、身近なものを上手に使いたい現実派。無理に自炊を始めるより、コンビニの「神フード」を選ぶだけで劇的に変われる才能があります。
+                </p>
+                <div class="bg-[#FAF7F2] p-6 rounded-2xl mb-8">
+                    <p class="text-sm font-bold mb-2">✨ あなたへのアドバイス</p>
+                    <p class="text-xs text-gray-600">明日からランチのパンを「ブランパン」に変えるだけで、1ヶ月後には顔周りがスッキリするかも？</p>
+                </div>
+                <div class="border-t border-dashed border-gray-300 pt-8">
+                    <p class="text-sm font-bold mb-4">もっと詳しく知りたいあなたへ</p>
+                    <p class="text-xs mb-6 text-gray-500">あなたのタイプに合わせた「コンビニ神フードList」を限定プレゼント中！</p>
+                    <button class="btn-gradient text-white w-full py-4 rounded-full font-bold shadow-md">
+                        限定資料を無料で受け取る
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 text-center text-xs text-gray-400">
+        &copy; 2024 Akanuke Project for 17years.
+    </footer>
+
+    <script>
+        let step = 1;
+        const questions = [
+            {
+                q: "放課後、ついつい食べちゃうのは？",
+                o: ["コンビニのホットスナック", "インスタで見た話題のスイーツ", "特に何も食べないけど塾前に夜食"]
+            },
+            {
+                q: "今のダイエットが続かない一番の理由は？",
+                o: ["我慢するのがつらい", "何をすればいいか分からない", "変化がすぐに感じられない"]
+            },
+            {
+                q: "どんな「垢抜け」に憧れる？",
+                o: ["透明感のある韓国アイドル風", "大人っぽい綺麗めなお姉さん", "ヘルシーでアクティブな女子高生"]
+            }
+        ];
+
+        function nextQuestion(choice) {
+            if (step < 3) {
+                step++;
+                document.getElementById('current-step').innerText = step;
+                document.getElementById('question-text').innerText = questions[step-1].q;
+                
+                const optionsDiv = document.getElementById('options');
+                optionsDiv.innerHTML = '';
+                questions[step-1].o.forEach((opt, i) => {
+                    const btn = document.createElement('button');
+                    btn.className = "w-full py-4 px-6 border border-gray-200 rounded-xl hover:bg-gray-50 hover:border-accent transition text-left";
+                    btn.innerText = opt;
+                    btn.onclick = () => nextQuestion(String.fromCharCode(65 + i));
+                    optionsDiv.appendChild(btn);
+                });
+            } else {
+                showResult();
+            }
+        }
+
+        function showResult() {
+            document.getElementById('quiz-container').classList.add('hidden');
+            const res = document.getElementById('result-container');
+            res.classList.remove('hidden');
+            res.classList.add('fade-in');
+        }
+    </script>
+</body>
+</html>
